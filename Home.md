@@ -15,4 +15,7 @@ Red is max. Blue & Black is mean and median. Green is number of successful learn
 * switches between C2+C3 & C4+C5 based on C1,2,0.47595,bagEarth,cubist
 * switches between -C2-C3 & C2+C3 based on C1,1,0.35625,cubist
 * randomly switches between C1 & C2,1,0.4389,svmLinear2
+
+
+
 Only 49 learners did not crash more than 30%.
