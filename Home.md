@@ -4,7 +4,6 @@ Second set. Basically everything from "7 to 10" folder. I was messing with the s
 
 
 
-Red is max. Blue & Black is mean and median. Green is number of successful runs.
 
 
 Correlation between Caret's variable importance.
