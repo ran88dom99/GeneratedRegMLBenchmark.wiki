@@ -15,8 +15,11 @@ hh 32hp7x5cv: gbm, krlsPoly, kknn, xgbLinear, RRF, cubist, rlm,  -SBC,
 
 
 Some learners benefit from specific pre-processing.
+
 cns:msaenet, gam, bam, svmLinear2, BstLm, gbm
+
 asis:"svmLinear3", "relaxo",  "superpc", "xgbTree",Rborist,
+
 range:"avNNet", "nnet", "pcaNNet", "glm.nb" ,ppr,
 
 
