@@ -1,4 +1,4 @@
-This is an attempt to predict the principal components of user ratings data using the other principal components. Old. Felle free to ignore this.
+This is an attempt to predict the principal components of user ratings data using the other principal components. Old. Feel free to ignore this.
 
 First caret on irlPCA of 4th booker's most similar. leaky! Cols selected for PCA. Small messy. 
 
