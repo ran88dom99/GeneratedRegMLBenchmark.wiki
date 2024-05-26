@@ -9,7 +9,7 @@ MLR only surpasses Caret on two generators and is surpassed on two as well. Comp
 Caret's again to compare:
 ![](https://github.com/ran88dom99/GeneratedRegMLBenchmark/blob/master/ExpiramentsAnalyses/7%20to%2010%20range%20asis%20cvhp%20first%20mlr%20importance/8th%20superlong%2016n32%2035adaptive%20rna%20nzv/8th%20superlong%2016n32%2035adaptive%20rna%20nzvPowerReorder.png) 
 
-# Best cross validation and CV for learners
+## Best cross validation and CV for learners
 Some learners need different amounts hyper-parameters and cross validation. Partly through [7 through 10 compare](https://github.com/ran88dom99/GeneratedRegMLBenchmark/blob/master/ExpiramentsAnalyses/7%20to%2010%20range%20asis%20cvhp%20first%20mlr%20importance/7th%20through%2010th%20minnecc%20compare.ods) and partly through ![](https://github.com/ran88dom99/GeneratedRegMLBenchmark/blob/master/ExpiramentsAnalyses/7%20to%2010%20range%20asis%20cvhp%20first%20mlr%20importance/789%20low%20high%20cv%20hp%20with%209s%20extra/lhw%20vs%20hh%20and%20boxes%20per%20learnr%20combo.png?raw=true) I guess that the following learner hpcv combinations work best (and if - precedes worst). 
 
 ll 6hp5cv: earth, BstLm, qrnn, -pcaNNet 
@@ -30,6 +30,6 @@ asis:"svmLinear3", "relaxo",  "superpc", "xgbTree",Rborist,
 range:"avNNet", "nnet", "pcaNNet", "glm.nb" ,ppr,
 
 
-Correlation between Caret's variable importance.
+##Correlation between Caret's variable importance.
 ![](https://github.com/ran88dom99/GeneratedRegMLBenchmark/blob/master/ExpiramentsAnalyses/7%20to%2010%20range%20asis%20cvhp%20first%20mlr%20importance/pearson.png)
 Diagonal is correlation between different pre-processing. Its often lower than neighbors. 
